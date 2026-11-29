@@ -1,7 +1,7 @@
 {
   "season": "20262027",
   "gameTypeId": 2,
-  "updatedAt": "2026-11-29T16:24:48.284201+00:00",
+  "updatedAt": "2026-11-29T19:30:37.572603+00:00",
   "source": "NHL Gamecenter boxscores · per-game ledger · playerId locked",
   "nightGameDate": "2026-11-28",
   "players": {
@@ -469,7 +469,7 @@
       "shots": 48,
       "shootingPct": 0.16666,
       "deltaGoals": 0,
-      "summaryGoals": 8,
+      "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -1249,11 +1249,11 @@
     }
   },
   "audit": {
-    "ledgerGames": 427,
-    "refreshedGamesThisRun": 102,
+    "ledgerGames": 428,
+    "refreshedGamesThisRun": 428,
     "summaryDiscrepancies": [],
     "summaryDiscrepancyCount": 0,
-    "mode": "incremental",
+    "mode": "full",
     "recheckDays": 14,
     "accountingRepairs": [],
     "accountingRepairCount": 0
