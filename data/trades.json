@@ -375,6 +375,24 @@
       "type": "regular_trade",
       "note": "",
       "githubIssue": 25
+    },
+    {
+      "date": "2026-11-30",
+      "timestamp": "2026-11-30T07:50:03.393496+00:00",
+      "manager": "XAVIER",
+      "outPlayer": "Alex Ovechkin",
+      "outPlayerId": 8471214,
+      "inPlayer": "Jackson Blake",
+      "inPlayerId": 8482809,
+      "countedTrade": true,
+      "tradeNumber": 2,
+      "bankedGoals": 1,
+      "outSeasonGoalsAtTrade": 1,
+      "incomingGoalsAtAcquisition": 8,
+      "goalSource": "NHL Gamecenter boxscore ledger",
+      "type": "regular_trade",
+      "note": "",
+      "githubIssue": 26
     }
   ]
 }

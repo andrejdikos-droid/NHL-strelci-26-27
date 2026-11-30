@@ -563,7 +563,7 @@
     {
       "name": "XAVIER",
       "projection": 237.3,
-      "tradesUsed": 1,
+      "tradesUsed": 2,
       "roster": [
         {
           "player": "Jack Eichel",
@@ -596,10 +596,10 @@
           "goalsAtAcquisition": 0
         },
         {
-          "player": "Alex Ovechkin",
-          "playerId": 8471214,
-          "bankedGoals": 0,
-          "goalsAtAcquisition": 0
+          "player": "Jackson Blake",
+          "playerId": 8482809,
+          "bankedGoals": 1,
+          "goalsAtAcquisition": 8
         },
         {
           "player": "Vasili Podkolzin",
