@@ -393,6 +393,24 @@
       "type": "regular_trade",
       "note": "",
       "githubIssue": 26
+    },
+    {
+      "date": "2026-12-09",
+      "timestamp": "2026-12-09T21:41:10.428072+00:00",
+      "manager": "ZELKIS",
+      "outPlayer": "Adam Fantilli",
+      "outPlayerId": 8484166,
+      "inPlayer": "Timo Meier",
+      "inPlayerId": 8478414,
+      "countedTrade": true,
+      "tradeNumber": 3,
+      "bankedGoals": 7,
+      "outSeasonGoalsAtTrade": 7,
+      "incomingGoalsAtAcquisition": 11,
+      "goalSource": "NHL Gamecenter boxscore ledger",
+      "type": "regular_trade",
+      "note": "",
+      "githubIssue": 27
     }
   ]
 }

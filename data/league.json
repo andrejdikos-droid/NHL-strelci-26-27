@@ -453,7 +453,7 @@
     {
       "name": "ZELKIS",
       "projection": 269.3,
-      "tradesUsed": 2,
+      "tradesUsed": 3,
       "roster": [
         {
           "player": "Jason Robertson",
@@ -498,10 +498,10 @@
           "goalsAtAcquisition": 0
         },
         {
-          "player": "Adam Fantilli",
-          "playerId": 8484166,
-          "bankedGoals": 0,
-          "goalsAtAcquisition": 0
+          "player": "Timo Meier",
+          "playerId": 8478414,
+          "bankedGoals": 7,
+          "goalsAtAcquisition": 11
         }
       ]
     },
