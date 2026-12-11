@@ -432,21 +432,21 @@
     },
     {
       "date": "2026-12-11",
-      "timestamp": "2026-12-11T06:54:39.551024+00:00",
-      "manager": "XAVIER",
-      "outPlayer": "Alex Tuch",
-      "outPlayerId": 8477949,
-      "inPlayer": "Boone Jenner",
-      "inPlayerId": 8476432,
-      "countedTrade": true,
-      "tradeNumber": 3,
-      "bankedGoals": 16,
-      "outSeasonGoalsAtTrade": 16,
-      "incomingGoalsAtAcquisition": 15,
-      "goalSource": "NHL Gamecenter boxscore ledger",
-      "type": "regular_trade",
-      "note": "",
-      "githubIssue": 29
+  "timestamp": "2026-12-11T06:54:39.551024+00:00",
+  "manager": "XAVIER",
+  "outPlayer": "Jordan Kyrou",
+  "outPlayerId": 8479385,
+  "inPlayer": "Boone Jenner",
+  "inPlayerId": 8476432,
+  "countedTrade": true,
+  "tradeNumber": 3,
+  "bankedGoals": 5,
+  "outSeasonGoalsAtTrade": 5,
+  "incomingGoalsAtAcquisition": 15,
+  "goalSource": "NHL Gamecenter boxscore ledger",
+  "type": "regular_trade",
+  "note": "Oprava chybne vybrateho OUT hraca",
+  "githubIssue": 29
     }
   ]
 }
