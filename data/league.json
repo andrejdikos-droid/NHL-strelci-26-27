@@ -563,7 +563,7 @@
     {
       "name": "XAVIER",
       "projection": 237.3,
-      "tradesUsed": 2,
+      "tradesUsed": 3,
       "roster": [
         {
           "player": "Jack Eichel",
@@ -584,10 +584,10 @@
           "goalsAtAcquisition": 0
         },
         {
-          "player": "Alex Tuch",
-          "playerId": 8477949,
-          "bankedGoals": 0,
-          "goalsAtAcquisition": 0
+          "player": "Boone Jenner",
+          "playerId": 8476432,
+          "bankedGoals": 16,
+          "goalsAtAcquisition": 15
         },
         {
           "player": "Lucas Raymond",
