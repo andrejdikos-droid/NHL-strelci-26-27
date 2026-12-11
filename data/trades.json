@@ -411,6 +411,24 @@
       "type": "regular_trade",
       "note": "",
       "githubIssue": 27
+    },
+    {
+      "date": "2026-12-11",
+      "timestamp": "2026-12-11T06:10:24.970205+00:00",
+      "manager": "PALI",
+      "outPlayer": "Nathan MacKinnon",
+      "outPlayerId": 8477492,
+      "inPlayer": "Ryan Leonard",
+      "inPlayerId": 8484186,
+      "countedTrade": true,
+      "tradeNumber": 3,
+      "bankedGoals": 10,
+      "outSeasonGoalsAtTrade": 10,
+      "incomingGoalsAtAcquisition": 12,
+      "goalSource": "NHL Gamecenter boxscore ledger",
+      "type": "regular_trade",
+      "note": "",
+      "githubIssue": 28
     }
   ]
 }

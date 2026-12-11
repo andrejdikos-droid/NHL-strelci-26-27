@@ -68,13 +68,13 @@
     {
       "name": "PALI",
       "projection": 267.3,
-      "tradesUsed": 2,
+      "tradesUsed": 3,
       "roster": [
         {
-          "player": "Nathan MacKinnon",
-          "playerId": 8477492,
-          "bankedGoals": 0,
-          "goalsAtAcquisition": 0
+          "player": "Ryan Leonard",
+          "playerId": 8484186,
+          "bankedGoals": 10,
+          "goalsAtAcquisition": 12
         },
         {
           "player": "Artemi Panarin",
