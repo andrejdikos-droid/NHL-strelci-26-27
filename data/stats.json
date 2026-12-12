@@ -1,9 +1,9 @@
 {
   "season": "20262027",
   "gameTypeId": 2,
-  "updatedAt": "2026-12-12T00:40:14.607349+00:00",
+  "updatedAt": "2026-12-12T23:14:50.329425+00:00",
   "source": "NHL Gamecenter boxscores · per-game ledger · playerId locked",
-  "nightGameDate": "2026-12-11",
+  "nightGameDate": "2026-12-12",
   "players": {
     "Connor McDavid": {
       "playerId": 8478402,
@@ -56,12 +56,12 @@
     "Andrei Svechnikov": {
       "playerId": 8480830,
       "goals": 15,
-      "gamesPlayed": 28,
+      "gamesPlayed": 29,
       "team": "CAR",
-      "shots": 81,
-      "shootingPct": 0.17283,
-      "deltaGoals": 1,
-      "summaryGoals": 14,
+      "shots": 84,
+      "shootingPct": 0.17857,
+      "deltaGoals": 0,
+      "summaryGoals": 15,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -91,12 +91,12 @@
     },
     "Joel Eriksson Ek": {
       "playerId": 8478493,
-      "goals": 12,
+      "goals": 13,
       "gamesPlayed": 34,
       "team": "MIN",
       "shots": 104,
       "shootingPct": 0.11538,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": 12,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -115,13 +115,13 @@
     },
     "Artemi Panarin": {
       "playerId": 8478550,
-      "goals": 12,
-      "gamesPlayed": 24,
+      "goals": 13,
+      "gamesPlayed": 25,
       "team": "LAK",
-      "shots": 71,
-      "shootingPct": 0.16901,
+      "shots": 77,
+      "shootingPct": 0.16883,
       "deltaGoals": 0,
-      "summaryGoals": 12,
+      "summaryGoals": 13,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -151,12 +151,12 @@
     },
     "Juraj Slafkovsky": {
       "playerId": 8483515,
-      "goals": 5,
+      "goals": 6,
       "gamesPlayed": 22,
       "team": "MTL",
       "shots": 50,
       "shootingPct": 0.04,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -188,10 +188,10 @@
     "Alexis Lafrenière": {
       "playerId": 8482109,
       "goals": 11,
-      "gamesPlayed": 31,
+      "gamesPlayed": 32,
       "team": "NYR",
-      "shots": 68,
-      "shootingPct": 0.16176,
+      "shots": 71,
+      "shootingPct": 0.15492,
       "deltaGoals": 0,
       "summaryGoals": 11,
       "goalSource": "NHL gamecenter boxscores",
@@ -211,13 +211,13 @@
     },
     "Jack Hughes": {
       "playerId": 8481559,
-      "goals": 15,
-      "gamesPlayed": 32,
+      "goals": 16,
+      "gamesPlayed": 33,
       "team": "NJD",
-      "shots": 119,
-      "shootingPct": 0.12605,
-      "deltaGoals": 0,
-      "summaryGoals": 15,
+      "shots": 122,
+      "shootingPct": 0.13114,
+      "deltaGoals": 1,
+      "summaryGoals": 16,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -259,13 +259,13 @@
     },
     "Will Smith": {
       "playerId": 8484227,
-      "goals": 11,
-      "gamesPlayed": 35,
+      "goals": 12,
+      "gamesPlayed": 36,
       "team": "SJS",
-      "shots": 81,
-      "shootingPct": 0.1358,
+      "shots": 84,
+      "shootingPct": 0.14285,
       "deltaGoals": 0,
-      "summaryGoals": 11,
+      "summaryGoals": 12,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -295,13 +295,13 @@
     },
     "Cole Caufield": {
       "playerId": 8481540,
-      "goals": 12,
-      "gamesPlayed": 33,
+      "goals": 13,
+      "gamesPlayed": 34,
       "team": "MTL",
-      "shots": 93,
-      "shootingPct": 0.12903,
-      "deltaGoals": 0,
-      "summaryGoals": 12,
+      "shots": 94,
+      "shootingPct": 0.13829,
+      "deltaGoals": 1,
+      "summaryGoals": 13,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -319,13 +319,13 @@
     },
     "Alex DeBrincat": {
       "playerId": 8479337,
-      "goals": 9,
-      "gamesPlayed": 30,
+      "goals": 10,
+      "gamesPlayed": 31,
       "team": "DET",
-      "shots": 101,
-      "shootingPct": 0.0891,
+      "shots": 109,
+      "shootingPct": 0.09174,
       "deltaGoals": 0,
-      "summaryGoals": null,
+      "summaryGoals": 10,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -428,10 +428,10 @@
     "Logan Stankoven": {
       "playerId": 8482702,
       "goals": 11,
-      "gamesPlayed": 29,
+      "gamesPlayed": 30,
       "team": "CAR",
-      "shots": 91,
-      "shootingPct": 0.12087,
+      "shots": 92,
+      "shootingPct": 0.11956,
       "deltaGoals": 0,
       "summaryGoals": 11,
       "goalSource": "NHL gamecenter boxscores",
@@ -476,7 +476,7 @@
     "Arseny Gritsyuk": {
       "playerId": 8481721,
       "goals": 13,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "team": "NJD",
       "shots": 80,
       "shootingPct": 0.1625,
@@ -499,13 +499,13 @@
     },
     "Mika Zibanejad": {
       "playerId": 8476459,
-      "goals": 9,
-      "gamesPlayed": 30,
+      "goals": 10,
+      "gamesPlayed": 31,
       "team": "NYR",
-      "shots": 56,
-      "shootingPct": 0.16071,
+      "shots": 57,
+      "shootingPct": 0.17543,
       "deltaGoals": 0,
-      "summaryGoals": null,
+      "summaryGoals": 10,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -536,7 +536,7 @@
     "Nick Suzuki": {
       "playerId": 8480018,
       "goals": 12,
-      "gamesPlayed": 27,
+      "gamesPlayed": 28,
       "team": "MTL",
       "shots": 72,
       "shootingPct": 0.16666,
@@ -631,23 +631,23 @@
     },
     "Sebastian Aho": {
       "playerId": 8478427,
-      "goals": 16,
-      "gamesPlayed": 30,
+      "goals": 17,
+      "gamesPlayed": 31,
       "team": "CAR",
-      "shots": 82,
-      "shootingPct": 0.19512,
+      "shots": 84,
+      "shootingPct": 0.20238,
       "deltaGoals": 0,
-      "summaryGoals": 16,
+      "summaryGoals": 17,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Nico Hischier": {
       "playerId": 8480002,
       "goals": 17,
-      "gamesPlayed": 32,
+      "gamesPlayed": 33,
       "team": "NJD",
-      "shots": 71,
-      "shootingPct": 0.23943,
+      "shots": 72,
+      "shootingPct": 0.23611,
       "deltaGoals": 0,
       "summaryGoals": 17,
       "goalSource": "NHL gamecenter boxscores",
@@ -655,12 +655,12 @@
     },
     "Dylan Larkin": {
       "playerId": 8477946,
-      "goals": 4,
+      "goals": 5,
       "gamesPlayed": 0,
       "team": "",
       "shots": 0,
       "shootingPct": null,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -680,10 +680,10 @@
     "Macklin Celebrini": {
       "playerId": 8484801,
       "goals": 15,
-      "gamesPlayed": 33,
+      "gamesPlayed": 34,
       "team": "SJS",
-      "shots": 126,
-      "shootingPct": 0.11904,
+      "shots": 128,
+      "shootingPct": 0.11718,
       "deltaGoals": 0,
       "summaryGoals": 15,
       "goalSource": "NHL gamecenter boxscores",
@@ -703,25 +703,25 @@
     },
     "Mark Scheifele": {
       "playerId": 8476460,
-      "goals": 12,
+      "goals": 13,
       "gamesPlayed": 34,
       "team": "WPG",
       "shots": 72,
       "shootingPct": 0.16666,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": 12,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Morgan Geekie": {
       "playerId": 8479987,
-      "goals": 10,
-      "gamesPlayed": 30,
+      "goals": 11,
+      "gamesPlayed": 31,
       "team": "BOS",
-      "shots": 54,
-      "shootingPct": 0.18518,
-      "deltaGoals": 0,
-      "summaryGoals": 10,
+      "shots": 58,
+      "shootingPct": 0.18965,
+      "deltaGoals": 1,
+      "summaryGoals": 11,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -763,7 +763,7 @@
     },
     "Seth Jarvis": {
       "playerId": 8482093,
-      "goals": 3,
+      "goals": 4,
       "gamesPlayed": 10,
       "team": "CAR",
       "shots": 18,
@@ -823,12 +823,12 @@
     },
     "Sidney Crosby": {
       "playerId": 8471675,
-      "goals": 9,
+      "goals": 10,
       "gamesPlayed": 30,
       "team": "PIT",
       "shots": 62,
       "shootingPct": 0.14516,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -859,13 +859,13 @@
     },
     "Timo Meier": {
       "playerId": 8478414,
-      "goals": 12,
-      "gamesPlayed": 32,
+      "goals": 14,
+      "gamesPlayed": 33,
       "team": "NJD",
-      "shots": 114,
-      "shootingPct": 0.10526,
-      "deltaGoals": 0,
-      "summaryGoals": 12,
+      "shots": 116,
+      "shootingPct": 0.12068,
+      "deltaGoals": 2,
+      "summaryGoals": 14,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
@@ -908,22 +908,22 @@
     "Bo Horvat": {
       "playerId": 8477500,
       "goals": 11,
-      "gamesPlayed": 31,
+      "gamesPlayed": 32,
       "team": "NYI",
-      "shots": 93,
-      "shootingPct": 0.10752,
-      "deltaGoals": 1,
-      "summaryGoals": 10,
+      "shots": 96,
+      "shootingPct": 0.11458,
+      "deltaGoals": 0,
+      "summaryGoals": 11,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Matvei Michkov": {
       "playerId": 8484387,
       "goals": 14,
-      "gamesPlayed": 31,
+      "gamesPlayed": 32,
       "team": "PHI",
-      "shots": 48,
-      "shootingPct": 0.29166,
+      "shots": 51,
+      "shootingPct": 0.2745,
       "deltaGoals": 0,
       "summaryGoals": 14,
       "goalSource": "NHL gamecenter boxscores",
@@ -943,12 +943,12 @@
     },
     "Matthew Knies": {
       "playerId": 8482720,
-      "goals": 8,
+      "goals": 9,
       "gamesPlayed": 0,
       "team": "",
       "shots": 0,
       "shootingPct": null,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -1015,23 +1015,23 @@
     },
     "Lucas Raymond": {
       "playerId": 8482078,
-      "goals": 11,
-      "gamesPlayed": 30,
+      "goals": 12,
+      "gamesPlayed": 31,
       "team": "DET",
-      "shots": 75,
-      "shootingPct": 0.14666,
+      "shots": 77,
+      "shootingPct": 0.15584,
       "deltaGoals": 0,
-      "summaryGoals": 11,
+      "summaryGoals": 12,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Jackson Blake": {
       "playerId": 8482809,
       "goals": 11,
-      "gamesPlayed": 30,
+      "gamesPlayed": 31,
       "team": "CAR",
-      "shots": 79,
-      "shootingPct": 0.13924,
+      "shots": 80,
+      "shootingPct": 0.1375,
       "deltaGoals": 0,
       "summaryGoals": 11,
       "goalSource": "NHL gamecenter boxscores",
@@ -1063,28 +1063,28 @@
     }
   },
   "managerTotals": {
-    "DIKSO": 95,
-    "PALI": 77,
-    "ANDROS": 98,
-    "DOMCO": 79,
+    "DIKSO": 96,
+    "PALI": 79,
+    "ANDROS": 100,
+    "DOMCO": 81,
     "IGOR": 89,
-    "MISO": 79,
-    "MIKY": 132,
-    "DOBRAK": 75,
-    "ZELKIS": 90,
-    "ONDRO": 92,
-    "XAVIER": 93
+    "MISO": 80,
+    "MIKY": 134,
+    "DOBRAK": 78,
+    "ZELKIS": 93,
+    "ONDRO": 93,
+    "XAVIER": 94
   },
   "managerDaily": {
     "DIKSO": 1,
-    "PALI": 0,
-    "ANDROS": 0,
-    "DOMCO": 0,
+    "PALI": 1,
+    "ANDROS": 1,
+    "DOMCO": 1,
     "IGOR": 0,
     "MISO": 0,
-    "MIKY": 0,
-    "DOBRAK": 0,
-    "ZELKIS": 0,
+    "MIKY": 1,
+    "DOBRAK": 2,
+    "ZELKIS": 3,
     "ONDRO": 1,
     "XAVIER": 0
   },
@@ -1097,32 +1097,32 @@
       "8480830": 15,
       "8477960": 5,
       "8476483": 10,
-      "8478493": 11
+      "8478493": 12
     },
     "PALI": {
       "8484186": 10,
-      "8478550": 12,
+      "8478550": 13,
       "8480039": 12,
       "8474564": 18,
-      "8483515": 5,
+      "8483515": 6,
       "8475798": 7,
       "8478401": 7,
       "8482109": 6
     },
     "ANDROS": {
       "8478864": 21,
-      "8481559": 15,
+      "8481559": 16,
       "8482699": 8,
       "8478420": 15,
       "8479343": 8,
-      "8484227": 11,
+      "8484227": 12,
       "8483516": 18,
       "8478010": 2
     },
     "DOMCO": {
-      "8481540": 12,
+      "8481540": 13,
       "8478398": 25,
-      "8479337": 9,
+      "8479337": 10,
       "8483431": 17,
       "8477940": 4,
       "8482149": 5,
@@ -1141,7 +1141,7 @@
     },
     "MISO": {
       "8476453": 10,
-      "8476459": 9,
+      "8476459": 10,
       "8476887": 12,
       "8479314": 8,
       "8480018": 12,
@@ -1154,30 +1154,30 @@
       "8483445": 26,
       "8477404": 15,
       "8475786": 4,
-      "8478427": 16,
+      "8478427": 17,
       "8480002": 17,
-      "8477946": 10,
+      "8477946": 11,
       "8484390": 15
     },
     "DOBRAK": {
       "8484801": 15,
       "8482740": 11,
-      "8476460": 12,
-      "8479987": 10,
+      "8476460": 13,
+      "8479987": 11,
       "8475754": 12,
       "8475166": 5,
       "8477942": 7,
-      "8482093": 3
+      "8482093": 4
     },
     "ZELKIS": {
       "8480027": 16,
       "8481557": 16,
       "8482097": 12,
       "8483493": 7,
-      "8471675": 9,
+      "8471675": 10,
       "8480208": 13,
       "8482175": 9,
-      "8478414": 8
+      "8478414": 10
     },
     "ONDRO": {
       "8477956": 11,
@@ -1186,7 +1186,7 @@
       "8477500": 11,
       "8484387": 14,
       "8480893": 6,
-      "8482720": 9,
+      "8482720": 10,
       "8484762": 17
     },
     "XAVIER": {
@@ -1194,36 +1194,56 @@
       "8480801": 16,
       "8477409": 13,
       "8477949": 16,
-      "8482078": 11,
+      "8482078": 12,
       "8482809": 4,
       "8481617": 15,
       "8476432": 5
     }
   },
   "currentSlotDaily": {
-    "DIKSO": {
-      "8480830": 1
+    "DOBRAK": {
+      "8479987": 1,
+      "8476460": 1
+    },
+    "ZELKIS": {
+      "8478414": 2,
+      "8471675": 1
+    },
+    "ANDROS": {
+      "8481559": 1
     },
     "ONDRO": {
-      "8477500": 1
+      "8482720": 1
+    },
+    "DOMCO": {
+      "8481540": 1
+    },
+    "PALI": {
+      "8483515": 1
+    },
+    "MIKY": {
+      "8477946": 1
+    },
+    "DIKSO": {
+      "8478493": 1
     }
   },
   "audit": {
-    "ledgerGames": 512,
-    "refreshedGamesThisRun": 98,
+    "ledgerGames": 517,
+    "refreshedGamesThisRun": 90,
     "summaryDiscrepancies": [
       {
-        "player": "Andrei Svechnikov",
-        "playerId": 8480830,
-        "ledgerGoals": 15,
-        "summaryGoals": 14,
+        "player": "Joel Eriksson Ek",
+        "playerId": 8478493,
+        "ledgerGoals": 13,
+        "summaryGoals": 12,
         "difference": 1
       },
       {
-        "player": "Bo Horvat",
-        "playerId": 8477500,
-        "ledgerGoals": 11,
-        "summaryGoals": 10,
+        "player": "Mark Scheifele",
+        "playerId": 8476460,
+        "ledgerGoals": 13,
+        "summaryGoals": 12,
         "difference": 1
       }
     ],
