@@ -602,7 +602,15 @@ def main():
 
     season = str(league["season"])
     game_type = int(league.get("gameTypeId", 2))
-    summary_rows = fetch_summary(season, game_type)
+        try:
+        summary_rows = fetch_summary(season, game_type)
+    except Exception as exc:
+        summary_rows = []
+        print(
+            "WARNING: NHL summary unavailable; "
+            "using official boxscore ledger. "
+            f"Details: {exc}"
+        )
     summary_by_id = {
         int(row["playerId"]): row
         for row in summary_rows
