@@ -1,18 +1,18 @@
 {
   "season": "20262027",
   "gameTypeId": 2,
-  "updatedAt": "2026-12-19T19:11:37.377494+00:00",
+  "updatedAt": "2026-12-20T13:36:10.872472+00:00",
   "source": "NHL Gamecenter boxscores · per-game ledger · playerId locked",
-  "nightGameDate": "2026-12-18",
+  "nightGameDate": "2026-12-19",
   "players": {
     "Connor McDavid": {
       "playerId": 8478402,
-      "goals": 24,
+      "goals": 25,
       "gamesPlayed": 36,
       "team": "EDM",
       "shots": 99,
       "shootingPct": 0.22222,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -24,7 +24,7 @@
       "team": "FLA",
       "shots": 100,
       "shootingPct": 0.15,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -48,7 +48,7 @@
       "team": "ANA",
       "shots": 41,
       "shootingPct": 0.17073,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -96,19 +96,19 @@
       "team": "MIN",
       "shots": 113,
       "shootingPct": 0.11504,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Ryan Leonard": {
       "playerId": 8484186,
-      "goals": 12,
+      "goals": 13,
       "gamesPlayed": 31,
       "team": "WSH",
       "shots": 86,
       "shootingPct": 0.13953,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -144,7 +144,7 @@
       "team": "NSH",
       "shots": 81,
       "shootingPct": 0.22222,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -199,24 +199,24 @@
     },
     "Kirill Kaprizov": {
       "playerId": 8478864,
-      "goals": 21,
+      "goals": 23,
       "gamesPlayed": 34,
       "team": "MIN",
       "shots": 90,
       "shootingPct": 0.23333,
-      "deltaGoals": 0,
+      "deltaGoals": 2,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Jack Hughes": {
       "playerId": 8481559,
-      "goals": 16,
+      "goals": 17,
       "gamesPlayed": 34,
       "team": "NJD",
       "shots": 125,
       "shootingPct": 0.128,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -295,7 +295,7 @@
     },
     "Cole Caufield": {
       "playerId": 8481540,
-      "goals": 14,
+      "goals": 15,
       "gamesPlayed": 35,
       "team": "MTL",
       "shots": 96,
@@ -307,12 +307,12 @@
     },
     "Kyle Connor": {
       "playerId": 8478398,
-      "goals": 25,
+      "goals": 26,
       "gamesPlayed": 36,
       "team": "WPG",
       "shots": 145,
       "shootingPct": 0.17241,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -451,12 +451,12 @@
     },
     "Gabriel Vilardi": {
       "playerId": 8480014,
-      "goals": 7,
+      "goals": 8,
       "gamesPlayed": 22,
       "team": "WPG",
       "shots": 46,
       "shootingPct": 0.06521,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -480,19 +480,19 @@
       "team": "NJD",
       "shots": 82,
       "shootingPct": 0.17073,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Nikita Kucherov": {
       "playerId": 8476453,
-      "goals": 10,
+      "goals": 12,
       "gamesPlayed": 26,
       "team": "TBL",
       "shots": 76,
       "shootingPct": 0.13157,
-      "deltaGoals": 0,
+      "deltaGoals": 2,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -504,7 +504,7 @@
       "team": "NYR",
       "shots": 65,
       "shootingPct": 0.16923,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -516,7 +516,7 @@
       "team": "NSH",
       "shots": 98,
       "shootingPct": 0.12244,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -528,14 +528,14 @@
       "team": "FLA",
       "shots": 58,
       "shootingPct": 0.12068,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Nick Suzuki": {
       "playerId": 8480018,
-      "goals": 13,
+      "goals": 14,
       "gamesPlayed": 29,
       "team": "MTL",
       "shots": 72,
@@ -607,12 +607,12 @@
     },
     "Jake Guentzel": {
       "playerId": 8477404,
-      "goals": 17,
+      "goals": 18,
       "gamesPlayed": 33,
       "team": "TBL",
       "shots": 85,
       "shootingPct": 0.18823,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -636,7 +636,7 @@
       "team": "CAR",
       "shots": 91,
       "shootingPct": 0.1978,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -648,19 +648,19 @@
       "team": "NJD",
       "shots": 75,
       "shootingPct": 0.22666,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
     "Dylan Larkin": {
       "playerId": 8477946,
-      "goals": 6,
+      "goals": 7,
       "gamesPlayed": 0,
       "team": "",
       "shots": 0,
       "shootingPct": null,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -691,12 +691,12 @@
     },
     "Wyatt Johnston": {
       "playerId": 8482740,
-      "goals": 13,
+      "goals": 15,
       "gamesPlayed": 30,
       "team": "DAL",
       "shots": 91,
       "shootingPct": 0.14285,
-      "deltaGoals": 0,
+      "deltaGoals": 2,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -792,7 +792,7 @@
       "team": "MIN",
       "shots": 130,
       "shootingPct": 0.12307,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -804,7 +804,7 @@
       "team": "BUF",
       "shots": 102,
       "shootingPct": 0.16666,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -835,7 +835,7 @@
     },
     "Drake Batherson": {
       "playerId": 8480208,
-      "goals": 13,
+      "goals": 14,
       "gamesPlayed": 36,
       "team": "OTT",
       "shots": 74,
@@ -852,7 +852,7 @@
       "team": "BOS",
       "shots": 47,
       "shootingPct": 0.12765,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -888,7 +888,7 @@
       "team": "BUF",
       "shots": 116,
       "shootingPct": 0.17241,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -996,7 +996,7 @@
       "team": "FLA",
       "shots": 78,
       "shootingPct": 0.16666,
-      "deltaGoals": 0,
+      "deltaGoals": 1,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -1063,34 +1063,34 @@
     }
   },
   "managerTotals": {
-    "DIKSO": 109,
-    "PALI": 84,
-    "ANDROS": 111,
-    "DOMCO": 87,
-    "IGOR": 98,
-    "MISO": 87,
-    "MIKY": 146,
-    "DOBRAK": 86,
-    "ZELKIS": 101,
+    "DIKSO": 110,
+    "PALI": 85,
+    "ANDROS": 114,
+    "DOMCO": 89,
+    "IGOR": 99,
+    "MISO": 90,
+    "MIKY": 148,
+    "DOBRAK": 88,
+    "ZELKIS": 102,
     "ONDRO": 103,
     "XAVIER": 100
   },
   "managerDaily": {
     "DIKSO": 2,
     "PALI": 1,
-    "ANDROS": 0,
-    "DOMCO": 1,
-    "IGOR": 0,
-    "MISO": 3,
-    "MIKY": 1,
-    "DOBRAK": 0,
-    "ZELKIS": 2,
-    "ONDRO": 1,
-    "XAVIER": 0
+    "ANDROS": 3,
+    "DOMCO": 2,
+    "IGOR": 2,
+    "MISO": 4,
+    "MIKY": 3,
+    "DOBRAK": 2,
+    "ZELKIS": 1,
+    "ONDRO": 0,
+    "XAVIER": 1
   },
   "currentSlotTotals": {
     "DIKSO": {
-      "8478402": 24,
+      "8478402": 25,
       "8477933": 16,
       "8479542": 13,
       "8484153": 10,
@@ -1100,7 +1100,7 @@
       "8478493": 13
     },
     "PALI": {
-      "8484186": 10,
+      "8484186": 11,
       "8478550": 13,
       "8480039": 12,
       "8474564": 19,
@@ -1110,8 +1110,8 @@
       "8482109": 9
     },
     "ANDROS": {
-      "8478864": 21,
-      "8481559": 16,
+      "8478864": 23,
+      "8481559": 17,
       "8482699": 10,
       "8478420": 17,
       "8479343": 8,
@@ -1120,8 +1120,8 @@
       "8478010": 4
     },
     "DOMCO": {
-      "8481540": 14,
-      "8478398": 25,
+      "8481540": 15,
+      "8478398": 26,
       "8479337": 12,
       "8483431": 18,
       "8477940": 5,
@@ -1135,16 +1135,16 @@
       "8482116": 19,
       "8482702": 13,
       "8477476": 15,
-      "8480014": 7,
+      "8480014": 8,
       "8478444": 8,
       "8481721": 8
     },
     "MISO": {
-      "8476453": 10,
+      "8476453": 12,
       "8476459": 12,
       "8476887": 13,
       "8479314": 9,
-      "8480018": 13,
+      "8480018": 14,
       "8475913": 13,
       "8477951": 7,
       "8476455": 10
@@ -1152,16 +1152,16 @@
     "MIKY": {
       "8477934": 31,
       "8483445": 29,
-      "8477404": 17,
+      "8477404": 18,
       "8475786": 4,
       "8478427": 19,
       "8480002": 19,
-      "8477946": 12,
+      "8477946": 13,
       "8484390": 15
     },
     "DOBRAK": {
       "8484801": 15,
-      "8482740": 13,
+      "8482740": 15,
       "8476460": 13,
       "8479987": 12,
       "8475754": 13,
@@ -1175,7 +1175,7 @@
       "8482097": 14,
       "8483493": 7,
       "8471675": 11,
-      "8480208": 13,
+      "8480208": 14,
       "8482175": 11,
       "8478414": 10
     },
@@ -1201,35 +1201,48 @@
     }
   },
   "currentSlotDaily": {
-    "MISO": {
-      "8476459": 1,
-      "8476887": 1,
-      "8480018": 1
+    "MIKY": {
+      "8480002": 1,
+      "8477404": 1,
+      "8477946": 1
     },
-    "PALI": {
-      "8474564": 1
+    "IGOR": {
+      "8481721": 1,
+      "8480014": 1
+    },
+    "ANDROS": {
+      "8481559": 1,
+      "8478864": 2
     },
     "ZELKIS": {
-      "8482097": 1,
-      "8481557": 1
-    },
-    "ONDRO": {
-      "8479420": 1
-    },
-    "DOMCO": {
-      "8481540": 1
+      "8482175": 1
     },
     "DIKSO": {
-      "8478493": 1,
-      "8484153": 1
+      "8477933": 1,
+      "8478402": 1
     },
-    "MIKY": {
-      "8478427": 1
+    "MISO": {
+      "8479314": 1,
+      "8476453": 2,
+      "8480018": 1
+    },
+    "XAVIER": {
+      "8477409": 1
+    },
+    "PALI": {
+      "8484186": 1
+    },
+    "DOMCO": {
+      "8481540": 1,
+      "8478398": 1
+    },
+    "DOBRAK": {
+      "8482740": 2
     }
   },
   "audit": {
-    "ledgerGames": 568,
-    "refreshedGamesThisRun": 105,
+    "ledgerGames": 576,
+    "refreshedGamesThisRun": 101,
     "summaryDiscrepancies": [],
     "summaryDiscrepancyCount": 0,
     "mode": "incremental",
