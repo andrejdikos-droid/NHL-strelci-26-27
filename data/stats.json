@@ -1,7 +1,7 @@
 {
   "season": "20262027",
   "gameTypeId": 2,
-  "updatedAt": "2026-12-20T13:36:10.872472+00:00",
+  "updatedAt": "2026-12-20T16:18:48.806586+00:00",
   "source": "NHL Gamecenter boxscores · per-game ledger · playerId locked",
   "nightGameDate": "2026-12-19",
   "players": {
@@ -415,7 +415,7 @@
     },
     "Tim Stutzle": {
       "playerId": 8482116,
-      "goals": 19,
+      "goals": 20,
       "gamesPlayed": 36,
       "team": "OTT",
       "shots": 79,
@@ -835,7 +835,7 @@
     },
     "Drake Batherson": {
       "playerId": 8480208,
-      "goals": 14,
+      "goals": 15,
       "gamesPlayed": 36,
       "team": "OTT",
       "shots": 74,
@@ -1067,11 +1067,11 @@
     "PALI": 85,
     "ANDROS": 114,
     "DOMCO": 89,
-    "IGOR": 99,
+    "IGOR": 100,
     "MISO": 90,
     "MIKY": 148,
     "DOBRAK": 88,
-    "ZELKIS": 102,
+    "ZELKIS": 103,
     "ONDRO": 103,
     "XAVIER": 100
   },
@@ -1132,7 +1132,7 @@
     "IGOR": {
       "8479318": 16,
       "8477939": 12,
-      "8482116": 19,
+      "8482116": 20,
       "8482702": 13,
       "8477476": 15,
       "8480014": 8,
@@ -1175,7 +1175,7 @@
       "8482097": 14,
       "8483493": 7,
       "8471675": 11,
-      "8480208": 14,
+      "8480208": 15,
       "8482175": 11,
       "8478414": 10
     },
@@ -1242,10 +1242,10 @@
   },
   "audit": {
     "ledgerGames": 576,
-    "refreshedGamesThisRun": 101,
+    "refreshedGamesThisRun": 576,
     "summaryDiscrepancies": [],
     "summaryDiscrepancyCount": 0,
-    "mode": "incremental",
+    "mode": "full",
     "recheckDays": 14,
     "accountingRepairs": [],
     "accountingRepairCount": 0
