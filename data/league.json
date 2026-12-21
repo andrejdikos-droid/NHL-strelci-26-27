@@ -68,7 +68,7 @@
     {
       "name": "PALI",
       "projection": 267.3,
-      "tradesUsed": 3,
+      "tradesUsed": 4,
       "roster": [
         {
           "player": "Ryan Leonard",
@@ -107,10 +107,10 @@
           "goalsAtAcquisition": 2
         },
         {
-          "player": "Pavel Zacha",
-          "playerId": 8478401,
-          "bankedGoals": 0,
-          "goalsAtAcquisition": 0
+          "player": "Nathan MacKinnon",
+          "playerId": 8477492,
+          "bankedGoals": 7,
+          "goalsAtAcquisition": 12
         },
         {
           "player": "Alexis Lafrenière",
@@ -562,56 +562,56 @@
     },
     {
       "name": "XAVIER",
-  "projection": 237.3,
-  "tradesUsed": 3,
-  "roster": [
-    {
-      "player": "Jack Eichel",
-      "playerId": 8478403,
-      "bankedGoals": 0,
-      "goalsAtAcquisition": 0
-    },
-    {
-      "player": "Brady Tkachuk",
-      "playerId": 8480801,
-      "bankedGoals": 0,
-      "goalsAtAcquisition": 0
-    },
-    {
-      "player": "Carter Verhaeghe",
-      "playerId": 8477409,
-      "bankedGoals": 0,
-      "goalsAtAcquisition": 0
-    },
-    {
-      "player": "Alex Tuch",
-      "playerId": 8477949,
-      "bankedGoals": 0,
-      "goalsAtAcquisition": 0
-    },
-    {
-      "player": "Lucas Raymond",
-      "playerId": 8482078,
-      "bankedGoals": 0,
-      "goalsAtAcquisition": 0
-    },
-    {
-      "player": "Jackson Blake",
-      "playerId": 8482809,
-      "bankedGoals": 1,
-      "goalsAtAcquisition": 8
-    },
-    {
-      "player": "Vasili Podkolzin",
-      "playerId": 8481617,
-      "bankedGoals": 0,
-      "goalsAtAcquisition": 2
-    },
-    {
-      "player": "Boone Jenner",
-      "playerId": 8476432,
-      "bankedGoals": 5,
-      "goalsAtAcquisition": 15
+      "projection": 237.3,
+      "tradesUsed": 3,
+      "roster": [
+        {
+          "player": "Jack Eichel",
+          "playerId": 8478403,
+          "bankedGoals": 0,
+          "goalsAtAcquisition": 0
+        },
+        {
+          "player": "Brady Tkachuk",
+          "playerId": 8480801,
+          "bankedGoals": 0,
+          "goalsAtAcquisition": 0
+        },
+        {
+          "player": "Carter Verhaeghe",
+          "playerId": 8477409,
+          "bankedGoals": 0,
+          "goalsAtAcquisition": 0
+        },
+        {
+          "player": "Alex Tuch",
+          "playerId": 8477949,
+          "bankedGoals": 0,
+          "goalsAtAcquisition": 0
+        },
+        {
+          "player": "Lucas Raymond",
+          "playerId": 8482078,
+          "bankedGoals": 0,
+          "goalsAtAcquisition": 0
+        },
+        {
+          "player": "Jackson Blake",
+          "playerId": 8482809,
+          "bankedGoals": 1,
+          "goalsAtAcquisition": 8
+        },
+        {
+          "player": "Vasili Podkolzin",
+          "playerId": 8481617,
+          "bankedGoals": 0,
+          "goalsAtAcquisition": 2
+        },
+        {
+          "player": "Boone Jenner",
+          "playerId": 8476432,
+          "bankedGoals": 5,
+          "goalsAtAcquisition": 15
         }
       ]
     }
