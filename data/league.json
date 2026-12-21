@@ -123,7 +123,7 @@
     {
       "name": "ANDROS",
       "projection": 277.3,
-      "tradesUsed": 1,
+      "tradesUsed": 2,
       "roster": [
         {
           "player": "Kirill Kaprizov",
@@ -144,10 +144,10 @@
           "goalsAtAcquisition": 0
         },
         {
-          "player": "Mikko Rantanen",
-          "playerId": 8478420,
-          "bankedGoals": 0,
-          "goalsAtAcquisition": 0
+          "player": "Adam Fantilli",
+          "playerId": 8484166,
+          "bankedGoals": 17,
+          "goalsAtAcquisition": 10
         },
         {
           "player": "Clayton Keller",

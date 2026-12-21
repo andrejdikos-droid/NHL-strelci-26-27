@@ -465,6 +465,24 @@
       "type": "regular_trade",
       "note": "",
       "githubIssue": 30
+    },
+    {
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T21:47:39.657790+00:00",
+      "manager": "ANDROS",
+      "outPlayer": "Mikko Rantanen",
+      "outPlayerId": 8478420,
+      "inPlayer": "Adam Fantilli",
+      "inPlayerId": 8484166,
+      "countedTrade": true,
+      "tradeNumber": 2,
+      "bankedGoals": 17,
+      "outSeasonGoalsAtTrade": 17,
+      "incomingGoalsAtAcquisition": 10,
+      "goalSource": "NHL Gamecenter boxscore ledger",
+      "type": "regular_trade",
+      "note": "",
+      "githubIssue": 31
     }
   ]
 }

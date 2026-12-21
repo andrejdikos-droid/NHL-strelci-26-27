@@ -1,7 +1,7 @@
 {
   "season": "20262027",
   "gameTypeId": 2,
-  "updatedAt": "2026-12-21T17:00:01.433185+00:00",
+  "updatedAt": "2026-12-21T21:48:09.220822+00:00",
   "source": "NHL Gamecenter boxscores · per-game ledger · playerId locked",
   "nightGameDate": "2026-12-20",
   "players": {
@@ -103,7 +103,7 @@
     },
     "Ryan Leonard": {
       "playerId": 8484186,
-      "goals": 13,
+      "goals": 14,
       "gamesPlayed": 31,
       "team": "WSH",
       "shots": 86,
@@ -233,13 +233,13 @@
       "goalSource": "NHL gamecenter boxscores",
       "found": true
     },
-    "Mikko Rantanen": {
-      "playerId": 8478420,
-      "goals": 17,
-      "gamesPlayed": 32,
-      "team": "DAL",
-      "shots": 70,
-      "shootingPct": 0.24285,
+    "Adam Fantilli": {
+      "playerId": 8484166,
+      "goals": 10,
+      "gamesPlayed": 0,
+      "team": "",
+      "shots": 0,
+      "shootingPct": null,
       "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
@@ -1064,7 +1064,7 @@
   },
   "managerTotals": {
     "DIKSO": 111,
-    "PALI": 88,
+    "PALI": 89,
     "ANDROS": 114,
     "DOMCO": 91,
     "IGOR": 100,
@@ -1100,7 +1100,7 @@
       "8478493": 13
     },
     "PALI": {
-      "8484186": 11,
+      "8484186": 12,
       "8478550": 13,
       "8480039": 12,
       "8474564": 19,
@@ -1113,7 +1113,7 @@
       "8478864": 23,
       "8481559": 17,
       "8482699": 10,
-      "8478420": 17,
+      "8484166": 17,
       "8479343": 8,
       "8484227": 15,
       "8483516": 20,
@@ -1231,8 +1231,8 @@
     }
   },
   "audit": {
-    "ledgerGames": 584,
-    "refreshedGamesThisRun": 103,
+    "ledgerGames": 585,
+    "refreshedGamesThisRun": 104,
     "summaryDiscrepancies": [],
     "summaryDiscrepancyCount": 0,
     "mode": "incremental",
