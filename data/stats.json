@@ -1,9 +1,9 @@
 {
   "season": "20262027",
   "gameTypeId": 2,
-  "updatedAt": "2026-12-23T20:47:52.273460+00:00",
+  "updatedAt": "2026-12-24T14:58:06.285331+00:00",
   "source": "NHL Gamecenter boxscores · per-game ledger · playerId locked",
-  "nightGameDate": "2026-12-22",
+  "nightGameDate": "2026-12-23",
   "players": {
     "Connor McDavid": {
       "playerId": 8478402,
@@ -48,7 +48,7 @@
       "team": "ANA",
       "shots": 41,
       "shootingPct": 0.17073,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -72,7 +72,7 @@
       "team": "",
       "shots": 0,
       "shootingPct": null,
-      "deltaGoals": 3,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -120,7 +120,7 @@
       "team": "LAK",
       "shots": 80,
       "shootingPct": 0.1625,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -216,7 +216,7 @@
       "team": "NJD",
       "shots": 125,
       "shootingPct": 0.128,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -264,7 +264,7 @@
       "team": "SJS",
       "shots": 87,
       "shootingPct": 0.16091,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -312,7 +312,7 @@
       "team": "WPG",
       "shots": 145,
       "shootingPct": 0.17241,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -324,7 +324,7 @@
       "team": "DET",
       "shots": 119,
       "shootingPct": 0.09243,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -396,7 +396,7 @@
       "team": "TOR",
       "shots": 110,
       "shootingPct": 0.14545,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -504,7 +504,7 @@
       "team": "NYR",
       "shots": 65,
       "shootingPct": 0.16923,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -600,7 +600,7 @@
       "team": "ANA",
       "shots": 137,
       "shootingPct": 0.20437,
-      "deltaGoals": 2,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -612,7 +612,7 @@
       "team": "TBL",
       "shots": 85,
       "shootingPct": 0.18823,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -660,7 +660,7 @@
       "team": "",
       "shots": 0,
       "shootingPct": null,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -684,7 +684,7 @@
       "team": "SJS",
       "shots": 131,
       "shootingPct": 0.1145,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -696,7 +696,7 @@
       "team": "DAL",
       "shots": 91,
       "shootingPct": 0.14285,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -744,7 +744,7 @@
       "team": "TOR",
       "shots": 32,
       "shootingPct": 0.09375,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -780,7 +780,7 @@
       "team": "DAL",
       "shots": 108,
       "shootingPct": 0.1574,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -852,7 +852,7 @@
       "team": "BOS",
       "shots": 47,
       "shootingPct": 0.12765,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -900,7 +900,7 @@
       "team": "NYR",
       "shots": 64,
       "shootingPct": 0.09375,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -948,7 +948,7 @@
       "team": "",
       "shots": 0,
       "shootingPct": null,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -1020,7 +1020,7 @@
       "team": "DET",
       "shots": 83,
       "shootingPct": 0.14457,
-      "deltaGoals": 1,
+      "deltaGoals": 0,
       "summaryGoals": null,
       "goalSource": "NHL gamecenter boxscores",
       "found": true
@@ -1076,17 +1076,17 @@
     "XAVIER": 102
   },
   "managerDaily": {
-    "DIKSO": 4,
-    "PALI": 1,
-    "ANDROS": 2,
-    "DOMCO": 2,
-    "IGOR": 1,
-    "MISO": 1,
-    "MIKY": 4,
-    "DOBRAK": 3,
-    "ZELKIS": 2,
-    "ONDRO": 2,
-    "XAVIER": 1
+    "DIKSO": 0,
+    "PALI": 0,
+    "ANDROS": 0,
+    "DOMCO": 0,
+    "IGOR": 0,
+    "MISO": 0,
+    "MIKY": 0,
+    "DOBRAK": 0,
+    "ZELKIS": 0,
+    "ONDRO": 0,
+    "XAVIER": 0
   },
   "currentSlotTotals": {
     "DIKSO": {
@@ -1200,53 +1200,10 @@
       "8476432": 5
     }
   },
-  "currentSlotDaily": {
-    "MIKY": {
-      "8477404": 1,
-      "8477946": 1,
-      "8483445": 2
-    },
-    "ZELKIS": {
-      "8482175": 1,
-      "8480027": 1
-    },
-    "ONDRO": {
-      "8481604": 1,
-      "8482720": 1
-    },
-    "MISO": {
-      "8476459": 1
-    },
-    "ANDROS": {
-      "8481559": 1,
-      "8484227": 1
-    },
-    "XAVIER": {
-      "8482078": 1
-    },
-    "DOMCO": {
-      "8479337": 1,
-      "8478398": 1
-    },
-    "IGOR": {
-      "8479318": 1
-    },
-    "DOBRAK": {
-      "8475166": 1,
-      "8482740": 1,
-      "8484801": 1
-    },
-    "DIKSO": {
-      "8477960": 3,
-      "8484153": 1
-    },
-    "PALI": {
-      "8478550": 1
-    }
-  },
+  "currentSlotDaily": {},
   "audit": {
     "ledgerGames": 600,
-    "refreshedGamesThisRun": 105,
+    "refreshedGamesThisRun": 102,
     "summaryDiscrepancies": [],
     "summaryDiscrepancyCount": 0,
     "mode": "incremental",
