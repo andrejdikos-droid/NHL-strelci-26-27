@@ -1,7 +1,7 @@
 {
   "season": "20262027",
   "gameTypeId": 2,
-  "updatedAt": "2026-12-27T17:29:37.720669+00:00",
+  "updatedAt": "2026-12-27T19:54:11.277025+00:00",
   "source": "NHL Gamecenter boxscores · per-game ledger · playerId locked",
   "nightGameDate": "2026-12-26",
   "players": {
@@ -1242,10 +1242,10 @@
   },
   "audit": {
     "ledgerGames": 611,
-    "refreshedGamesThisRun": 611,
+    "refreshedGamesThisRun": 85,
     "summaryDiscrepancies": [],
     "summaryDiscrepancyCount": 0,
-    "mode": "full",
+    "mode": "incremental",
     "recheckDays": 14,
     "accountingRepairs": [],
     "accountingRepairCount": 0
